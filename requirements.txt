@@ -1,0 +1,14 @@
+streamlit
+streamlit-mic-recorder
+pandas
+plotly
+python-dotenv
+requests
+aiogram
+aiogram
+pandas
+plotly
+python-dotenv
+requests
+streamlit
+streamlit-mic-recorder
